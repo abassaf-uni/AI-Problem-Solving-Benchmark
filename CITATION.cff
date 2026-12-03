@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as follows."
+title: "AI Problem-Solving Benchmark Dataset"
+authors:
+  - family-names: Assaf
+    given-names: "Abdelbaset J."
+  - family-names: Alzaghoul
+    given-names: Esra
+  - family-names: Aridi
+    given-names: Majd
+  - family-names: Khalifeh
+    given-names: Salma
+  - family-names: Azaizeh
+    given-names: Zaina
+  - family-names: Abdellatif
+    given-names: Hadeel
+doi: "10.5281/zenodo.24655070"
+type: dataset
